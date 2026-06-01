@@ -225,4 +225,4 @@ VITE_API_URL=https://inventory-order-management-system-5fi9.onrender.com
 
 **Princy Patwa**
 B.Tech CSE | Full Stack & AI Enthusiast
-MANIT / NIT Bhopal
+NIT Bhopal
