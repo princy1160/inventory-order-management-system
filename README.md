@@ -1,97 +1,132 @@
-# Inventory & Order Management System
+#Inventory & Order Management System
 
-Full-stack production-ready assessment project using React, FastAPI, PostgreSQL, Docker, and Docker Compose.
+A full-stack Inventory and Order Management System built using React, FastAPI, PostgreSQL, and Docker. The project allows users to manage products, customers, and orders with real-time inventory tracking and a simple responsive dashboard.
 
-## Features
-- Product CRUD with unique SKU
-- Customer CRUD with unique email
-- Order creation with automatic total calculation
-- Inventory validation and automatic stock deduction
-- Dashboard summary: products, customers, orders, low-stock products
-- Responsive React UI
-- Dockerized frontend, backend, and PostgreSQL database
+#Features
+Product management with unique SKU validation
+Customer management with unique email validation
+Order creation with automatic total calculation
+Inventory validation with automatic stock deduction
+Dashboard with product, customer, order, and low-stock summary
+Responsive frontend UI
+Dockerized backend and database setup
 
-## Tech Stack
-- Frontend: React + Vite
-- Backend: Python FastAPI
-- Database: PostgreSQL
-- ORM: SQLAlchemy
-- Containerization: Docker + Docker Compose
+#Tech Stack
 
-## Run Locally With Docker Compose
-```bash
-git clone <your-repo-url>
+Frontend: React + Vite
+Backend: FastAPI (Python)
+Database: PostgreSQL
+ORM: SQLAlchemy
+Containerization: Docker & Docker Compose
+
+#Live Deployment
+Frontend (Vercel)
+
+https://inventory-order-frontend-fde9nx8v3-princy-patwas-projects.vercel.app/
+
+Backend API (Render)
+
+https://inventory-order-management-system-5fi9.onrender.com
+
+Database
+
+PostgreSQL hosted on Render.
+
+Docker Hub Backend Image
+
+https://hub.docker.com/repository/docker/princy456/inventory-backend/general
+
+Run Locally Using Docker
+
+Clone the repository:
+
+git clone https://github.com/princy1160/inventory-order-management-system.git
+
+Move to project folder:
+
 cd inventory_order_system
+
+Run Docker Compose:
+
 docker compose up --build
-```
 
-Open:
-- Frontend: http://localhost:3000
-- Backend API: http://localhost:8000
-- Swagger API Docs: http://localhost:8000/docs
+Application URLs:
 
-## API Endpoints
-### Products
-- POST `/products`
-- GET `/products`
-- GET `/products/{id}`
-- PUT `/products/{id}`
-- DELETE `/products/{id}`
+Frontend:
 
-### Customers
-- POST `/customers`
-- GET `/customers`
-- GET `/customers/{id}`
-- DELETE `/customers/{id}`
+http://localhost:3000
 
-### Orders
-- POST `/orders`
-- GET `/orders`
-- GET `/orders/{id}`
-- DELETE `/orders/{id}`
+Backend API:
 
-### Dashboard
-- GET `/dashboard`
+http://localhost:8000
 
-## Docker Hub Backend Image
-Build and push:
-```bash
-cd backend
-docker build -t <dockerhub-username>/inventory-backend:latest .
-docker login
-docker push <dockerhub-username>/inventory-backend:latest
-```
+Swagger Docs:
 
-## Backend Deployment on Render
-1. Push code to GitHub.
-2. Create PostgreSQL database on Render.
-3. Create a Web Service for backend.
-4. Root directory: `backend`.
-5. Add environment variables:
-   - `DATABASE_URL=<render-postgres-external-or-internal-url>`
-   - `CORS_ORIGINS=<your-vercel-or-netlify-frontend-url>`
-6. Start command:
-```bash
+http://localhost:8000/docs
+API Endpoints
+Products
+POST /products
+GET /products
+GET /products/{id}
+PUT /products/{id}
+DELETE /products/{id}
+Customers
+POST /customers
+GET /customers
+GET /customers/{id}
+DELETE /customers/{id}
+Orders
+POST /orders
+GET /orders
+GET /orders/{id}
+DELETE /orders/{id}
+Dashboard
+GET /dashboard
+Backend Deployment (Render)
+
+Backend was deployed on Render using FastAPI and PostgreSQL.
+
+Configuration used:
+
+Root Directory: backend
+
+Environment Variables:
+
+DATABASE_URL=<postgres-url>
+CORS_ORIGINS=<frontend-url>
+
+Start Command:
+
 uvicorn app.main:app --host 0.0.0.0 --port $PORT
-```
+Frontend Deployment (Vercel)
 
-## Frontend Deployment on Vercel or Netlify
-1. Root directory: `frontend`.
-2. Build command:
-```bash
+Frontend was deployed on Vercel.
+
+Configuration used:
+
+Root Directory: frontend
+
+Build Command:
+
 npm run build
-```
-3. Output directory:
-```bash
-dist
-```
-4. Add environment variable:
-```bash
-VITE_API_URL=<your-live-backend-api-url>
-```
 
-## Submission Checklist
-- GitHub repository link
-- Docker Hub backend image link
-- Live frontend URL
-- Live backend API URL
+Output Directory:
+
+dist
+
+Environment Variable:
+
+VITE_API_URL=https://inventory-order-management-system-5fi9.onrender.com
+Submission Links
+
+GitHub Repository:
+https://github.com/princy1160/inventory-order-management-system
+
+Docker Hub Backend Image:
+https://hub.docker.com/repository/docker/princy456/inventory-backend/general
+
+Frontend Hosted URL:
+https://inventory-order-frontend-fde9nx8v3-princy-patwas-projects.vercel.app/
+
+Backend Hosted URL:
+https://inventory-order-management-system-5fi9.onrender.com
