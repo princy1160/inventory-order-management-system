@@ -1,69 +1,53 @@
-#Inventory & Order Management System
+📦 Inventory & Order Management System
 
-A full-stack Inventory and Order Management System built using React, FastAPI, PostgreSQL, and Docker. The project allows users to manage products, customers, and orders with real-time inventory tracking and a simple responsive dashboard.
+A full-stack Inventory & Order Management System built using React, FastAPI, PostgreSQL, and Docker.
+This project helps manage products, customers, and orders while maintaining inventory automatically through stock tracking and order validation.
 
-#Features
-Product management with unique SKU validation
-Customer management with unique email validation
-Order creation with automatic total calculation
-Inventory validation with automatic stock deduction
-Dashboard with product, customer, order, and low-stock summary
-Responsive frontend UI
-Dockerized backend and database setup
+🚀 Features
 
-#Tech Stack
+✅ Product CRUD with unique SKU validation
+✅ Customer CRUD with unique email validation
+✅ Order creation with automatic total calculation
+✅ Inventory validation with automatic stock deduction
+✅ Dashboard summary for products, customers, orders, and low-stock items
+✅ Responsive React frontend
+✅ Dockerized backend and PostgreSQL setup
 
-Frontend: React + Vite
-Backend: FastAPI (Python)
-Database: PostgreSQL
-ORM: SQLAlchemy
-Containerization: Docker & Docker Compose
-
-#Live Deployment
+🛠 Tech Stack
+Layer	Technology
+Frontend	React + Vite
+Backend	FastAPI (Python)
+Database	PostgreSQL
+ORM	SQLAlchemy
+Containerization	Docker & Docker Compose
+🌐 Live Deployment
 Frontend (Vercel)
 
-https://inventory-order-frontend-fde9nx8v3-princy-patwas-projects.vercel.app/
+🔗 https://inventory-order-frontend-fde9nx8v3-princy-patwas-projects.vercel.app/
 
 Backend API (Render)
 
-https://inventory-order-management-system-5fi9.onrender.com
-
-Database
-
-PostgreSQL hosted on Render.
+🔗 https://inventory-order-management-system-5fi9.onrender.com
 
 Docker Hub Backend Image
 
-https://hub.docker.com/repository/docker/princy456/inventory-backend/general
+🔗 https://hub.docker.com/repository/docker/princy456/inventory-backend/general
 
-Run Locally Using Docker
-
-Clone the repository:
-
+⚙️ Run Locally Using Docker
+1. Clone Repository
 git clone https://github.com/princy1160/inventory-order-management-system.git
-
-Move to project folder:
-
+2. Move to Project Folder
 cd inventory_order_system
-
-Run Docker Compose:
-
+3. Start Docker Containers
 docker compose up --build
-
-Application URLs:
-
-Frontend:
-
+📍 Local URLs
+Frontend
 http://localhost:3000
-
-Backend API:
-
+Backend API
 http://localhost:8000
-
-Swagger Docs:
-
+Swagger Documentation
 http://localhost:8000/docs
-API Endpoints
+📌 API Endpoints
 Products
 POST /products
 GET /products
@@ -82,51 +66,58 @@ GET /orders/{id}
 DELETE /orders/{id}
 Dashboard
 GET /dashboard
-Backend Deployment (Render)
+🐳 Docker Setup
+Build Backend Image
+cd backend
+docker build -t princy456/inventory-backend:v1 .
+Login to Docker Hub
+docker login
+Push Image
+docker push princy456/inventory-backend:v1
+☁️ Backend Deployment (Render)
 
-Backend was deployed on Render using FastAPI and PostgreSQL.
+Backend is deployed on Render using FastAPI and PostgreSQL.
 
-Configuration used:
-
-Root Directory: backend
-
-Environment Variables:
-
+Configuration
+Root Directory
+backend
+Environment Variables
 DATABASE_URL=<postgres-url>
 CORS_ORIGINS=<frontend-url>
-
-Start Command:
-
+Start Command
 uvicorn app.main:app --host 0.0.0.0 --port $PORT
-Frontend Deployment (Vercel)
+▲ Frontend Deployment (Vercel)
 
-Frontend was deployed on Vercel.
+Frontend is deployed on Vercel.
 
-Configuration used:
-
-Root Directory: frontend
-
-Build Command:
-
+Configuration
+Root Directory
+frontend
+Build Command
 npm run build
-
-Output Directory:
-
+Output Directory
 dist
-
-Environment Variable:
-
+Environment Variable
 VITE_API_URL=https://inventory-order-management-system-5fi9.onrender.com
-Submission Links
+📎 Submission Links
+GitHub Repository
 
-GitHub Repository:
-https://github.com/princy1160/inventory-order-management-system
+🔗 https://github.com/princy1160/inventory-order-management-system
 
-Docker Hub Backend Image:
-https://hub.docker.com/repository/docker/princy456/inventory-backend/general
+Docker Hub Backend Image
 
-Frontend Hosted URL:
-https://inventory-order-frontend-fde9nx8v3-princy-patwas-projects.vercel.app/
+🔗 https://hub.docker.com/repository/docker/princy456/inventory-backend/general
 
-Backend Hosted URL:
-https://inventory-order-management-system-5fi9.onrender.com
+Frontend Hosted URL
+
+🔗 https://inventory-order-frontend-fde9nx8v3-princy-patwas-projects.vercel.app/
+
+Backend Hosted URL
+
+🔗 https://inventory-order-management-system-5fi9.onrender.com
+
+👩‍💻 Author
+
+Princy Patwa
+B.Tech CSE | Full Stack & AI Enthusiast
+MANIT / NIT Bhopalender.com
